@@ -1,0 +1,1 @@
+# Politica-app-cat-logo
